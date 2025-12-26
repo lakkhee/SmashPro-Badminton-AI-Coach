@@ -1,0 +1,242 @@
+{
+  "Block": {
+    "elbow_angle": {
+      "Keep your elbow slightly bent for better control.": "Maintain a small bend in your elbow. Avoid locking the joint to allow smooth reaction when blocking."
+    },
+    "knee_angle": {
+      "Stay upright, knees should not bend too much.": "Keep your knees slightly bent but mostly upright to maintain balance."
+    },
+    "shoulder_angle": {
+      "Shoulder should align to face the shuttle.": "Rotate your shoulders to face the incoming shuttle and keep them relaxed."
+    },
+    "general_feedback": "Maintain compact elbow, stable knees, and proper shoulder alignment for effective blocking."
+  },
+  "Clear": {
+    "elbow_angle": {
+      "Fully extend your arm for maximum shuttle height.": "Stretch the arm fully during the stroke without locking the elbow."
+    },
+    "knee_angle": {
+      "Use leg power but avoid over-bending knees.": "Bend knees slightly to push off and generate power while keeping balance."
+    },
+    "shoulder_angle": {
+      "Rotate shoulders to generate power.": "Rotate shoulders toward the stroke direction to transfer energy efficiently."
+    },
+    "general_feedback": "Combine arm extension, shoulder rotation, and leg push for a strong clear."
+  },
+  "Defensive Clear": {
+    "elbow_angle": {
+      "Arm should be extended but slightly relaxed.": "Extend your arm fully but stay relaxed to absorb incoming force."
+    },
+    "knee_angle": {
+      "Stay low but not too crouched.": "Keep knees slightly bent for agility and stability."
+    },
+    "shoulder_angle": {
+      "Shoulder rotation helps absorb smash force.": "Rotate shoulders to mitigate smash impact and control the stroke."
+    },
+    "general_feedback": "Maintain relaxed arm, proper knee bend, and shoulder rotation for defensive clears."
+  },
+  "Defensive Drive": {
+    "elbow_angle": {
+      "Elbow should stay compact for quick reactions.": "Keep your elbow close to the body to allow rapid racket movements."
+    },
+    "knee_angle": {
+      "Slight bend in knees allows fast recovery.": "Maintain a small knee bend to move quickly into position."
+    },
+    "shoulder_angle": {
+      "Square shoulders for quick redirection.": "Align your shoulders with the net for fast directional changes."
+    },
+    "general_feedback": "Keep your body compact and ready to react quickly for defensive drives."
+  },
+  "Lift": {
+    "elbow_angle": {
+      "Extend fully to lift the shuttle high.": "Stretch your arm fully to lift the shuttle, keeping the movement controlled."
+    },
+    "knee_angle": {
+      "Bend knees slightly to push upwards.": "Use a slight knee bend to generate lift while maintaining balance."
+    },
+    "shoulder_angle": {
+      "Use shoulder rotation to lift effectively.": "Rotate shoulders upward in the direction of the stroke."
+    },
+    "general_feedback": "Coordinate arm, knees, and shoulders to lift the shuttle efficiently."
+  },
+  "Long Serve": {
+    "elbow_angle": {
+      "Keep arm straight while serving high.": "Maintain a straight elbow to maximize shuttle reach."
+    },
+    "knee_angle": {
+      "Avoid unnecessary knee bend.": "Stand tall, using minimal knee flex for stability."
+    },
+    "shoulder_angle": {
+      "Shoulder should swing fluidly upwards.": "Swing shoulder in a smooth arc to enhance shuttle height."
+    },
+    "general_feedback": "Combine straight arm and smooth shoulder swing for a high long serve."
+  },
+  "Push Shot": {
+    "elbow_angle": {
+      "Keep elbow bent to push shuttle forward.": "Slightly bend elbow to control shuttle direction."
+    },
+    "knee_angle": {
+      "Stand stable with minimal knee bend.": "Keep knees slightly bent to absorb movement and maintain stability."
+    },
+    "shoulder_angle": {
+      "Align shoulder forward for accuracy.": "Face your shoulder in the stroke direction to improve aim."
+    },
+    "general_feedback": "Use controlled arm and shoulder alignment to push shuttle accurately."
+  },
+  "Rear Court Flat Drive": {
+    "elbow_angle": {
+      "Keep elbow close to body for fast drives.": "Elbow should stay compact for quick reaction."
+    },
+    "knee_angle": {
+      "Knees slightly bent for recovery speed.": "Bend knees minimally to move quickly across the court."
+    },
+    "shoulder_angle": {
+      "Rotate shoulder slightly forward.": "Lead stroke with shoulder rotation to direct shuttle efficiently."
+    },
+    "general_feedback": "Compact posture and shoulder rotation help drive shuttle quickly from the rear court."
+  },
+  "Rush Shot": {
+    "elbow_angle": {
+      "Compact elbow helps in quick interception.": "Keep elbow close to torso for fast reflex shots."
+    },
+    "knee_angle": {
+      "Stay low and balanced.": "Slight knee bend keeps center of gravity low for agility."
+    },
+    "shoulder_angle": {
+      "Shoulders should lean forward for speed.": "Lean shoulders forward to move racket quickly."
+    },
+    "general_feedback": "Maintain compact posture for fast, aggressive shots."
+  },
+  "Short Flat Shot": {
+    "elbow_angle": {
+      "Compact elbow for controlled short shots.": "Keep elbow close to the body for precise control."
+    },
+    "knee_angle": {
+      "Slightly bent knees aid balance.": "Bend knees just enough to maintain stability."
+    },
+    "shoulder_angle": {
+      "Face shuttle directly with shoulders.": "Align shoulders with shuttle for accuracy."
+    },
+    "general_feedback": "Maintain compact form and balance for effective short flat shots."
+  },
+  "Short Serve": {
+    "elbow_angle": {
+      "Slight elbow bend ensures shuttle control.": "Slightly bend elbow to guide shuttle softly over the net."
+    },
+    "knee_angle": {
+      "Stand tall with light knee flex.": "Maintain balance with minimal knee bend."
+    },
+    "shoulder_angle": {
+      "Shoulder stays relaxed and neutral.": "Keep shoulder relaxed for smooth and controlled serving motion."
+    },
+    "general_feedback": "Maintain relaxed shoulder and slight elbow bend for controlled short serves."
+  },
+  "Smash": {
+    "elbow_angle": {
+      "Fully extend arm to maximize power.": "Extend elbow completely to add force to the smash."
+    },
+    "knee_angle": {
+      "Bend knees for explosive jump.": "Flex knees before jumping to add vertical power."
+    },
+    "shoulder_angle": {
+      "Rotate shoulder down for steep angle.": "Rotate shoulder downward to create a steep shuttle trajectory."
+    },
+    "general_feedback": "Use full arm extension, knees, and shoulder rotation for a powerful smash."
+  },
+  "Tap Smash": {
+    "elbow_angle": {
+      "Slightly bent elbow for tapping motion.": "Keep elbow slightly bent for soft, controlled smashes."
+    },
+    "knee_angle": {
+      "Keep knees stable, avoid deep bend.": "Minimal knee bend ensures stable stance."
+    },
+    "shoulder_angle": {
+      "Shoulder rotation gives quick shuttle tap.": "Rotate shoulder gently for a quick tapping shot."
+    },
+    "general_feedback": "Use slight arm bend and shoulder rotation for controlled tap smashes."
+  },
+  "Transitional Slice": {
+    "elbow_angle": {
+      "Relax elbow during slicing motion.": "Keep elbow loose to guide shuttle smoothly."
+    },
+    "knee_angle": {
+      "Stable knees for controlled slicing.": "Bend knees slightly to absorb movement and maintain balance."
+    },
+    "shoulder_angle": {
+      "Rotate shoulder slightly for deception.": "Small shoulder rotation adds spin and misleads opponent."
+    },
+    "general_feedback": "Maintain relaxed elbow and slight shoulder rotation for deceptive slices."
+  },
+  "backhand_drive": {
+    "elbow_angle": {
+      "Keep elbow close for backhand drive.": "Maintain compact elbow to execute fast backhand shots."
+    },
+    "knee_angle": {
+      "Slight knee bend for quick return.": "Keep knees lightly bent to react swiftly."
+    },
+    "shoulder_angle": {
+      "Square shoulders for stability.": "Align shoulders to net for stability."
+    },
+    "general_feedback": "Compact elbow and stable shoulders for efficient backhand drives."
+  },
+  "backhand_net_shot": {
+    "elbow_angle": {
+      "Relaxed elbow for soft net control.": "Keep elbow loose to softly guide shuttle near net."
+    },
+    "knee_angle": {
+      "Lower stance for net approach.": "Bend knees slightly for better reach and balance."
+    },
+    "shoulder_angle": {
+      "Shoulder should face the shuttle.": "Rotate shoulders toward shuttle for precision."
+    },
+    "general_feedback": "Maintain relaxed elbow and shoulder alignment for accurate net shots."
+  },
+  "forehand_clear": {
+    "elbow_angle": {
+      "Fully extend arm for high shuttle arc.": "Extend elbow fully to push shuttle high and far."
+    },
+    "knee_angle": {
+      "Bend knees to push upwards.": "Slight knee flex generates lift power."
+    },
+    "shoulder_angle": {
+      "Rotate shoulders for lift power.": "Rotate shoulders to add energy to shuttle."
+    },
+    "general_feedback": "Combine arm, knees, and shoulder rotation for a strong forehand clear."
+  },
+  "forehand_drive": {
+    "elbow_angle": {
+      "Compact elbow keeps drive fast.": "Keep elbow close to torso for speed."
+    },
+    "knee_angle": {
+      "Knees stable for recovery.": "Light knee bend aids quick position recovery."
+    },
+    "shoulder_angle": {
+      "Forward-facing shoulder for precision.": "Point shoulder toward shuttle direction."
+    },
+    "general_feedback": "Compact elbow and precise shoulder alignment for fast forehand drives."
+  },
+  "forehand_lift": {
+    "elbow_angle": {
+      "Extend elbow for height.": "Fully extend elbow to lift shuttle high, keeping movement controlled."
+    },
+    "knee_angle": {
+      "Push upward using knees.": "Slightly bend knees to generate lift while maintaining balance."
+    },
+    "shoulder_angle": {
+      "Rotate shoulder upward smoothly.": "Rotate shoulders smoothly in stroke direction for better lift."
+    },
+    "general_feedback": "Coordinate arm, knees, and shoulders to lift shuttle effectively."
+  },
+  "forehand_net_shot": {
+    "elbow_angle": {
+      "Relax elbow to guide shuttle softly.": "Keep elbow relaxed to control shuttle near net."
+    },
+    "knee_angle": {
+      "Slight bend in knees for balance.": "Bend knees lightly to maintain balance and allow adjustments."
+    },
+    "shoulder_angle": {
+      "Square shoulder to shuttle.": "Align shoulders towards shuttle for precise placement."
+    },
+    "general_feedback": "Maintain relaxed elbow and proper shoulder alignment for controlled net shots."
+  }
+}

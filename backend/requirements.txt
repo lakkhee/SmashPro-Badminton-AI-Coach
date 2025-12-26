@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+pymongo
+dnspython
+python-multipart
+passlib[bcrypt]
+python-jose[cryptography]
+joblib
+scikit-learn
+numpy
+mediapipe
+opencv-python
+tensorflow>=2.12.0
