@@ -1,50 +1,82 @@
-# Welcome to your Expo app 👋
+🏸 SmashPro – AI-Powered Badminton Performance Analysis App
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+SmashPro is an AI-powered mobile application designed to help badminton players improve their skills through automated motion analysis. The app uses computer vision and machine learning techniques to analyze recorded badminton sessions and provide technique-based feedback, helping players train smarter without relying solely on professional coaching.
 
-## Get started
+This project was developed as an undergraduate final-year project to address the lack of affordable, objective, and movement-focused coaching tools in badminton training.
 
-1. Install dependencies
+🚀 Key Features
 
-   ```bash
-   npm install
-   ```
+📹 Session Recording & Upload
+Record badminton practice sessions directly through the mobile app.
 
-2. Start the app
+🧠 AI-Based Motion Analysis
+Automatically detects badminton actions and evaluates body movements using pose estimation.
 
-   ```bash
-   npx expo start
-   ```
+📊 Technique Feedback
+Provides detailed feedback on joint movements such as elbow, shoulder, and knee angles.
 
-In the output, you'll find options to open the app in a
+🕒 Session History Tracking
+View past sessions grouped by date to monitor performance improvement over time.
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+🎥 Video Playback with Analysis
+Replay training videos alongside AI-generated insights.
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+👤 User Authentication
+Secure login and personalized session history for each user.
 
-## Get a fresh project
+🧩 Problem Addressed
 
-When you're ready, run:
+⦁	Limited access to professional badminton coaching
 
-```bash
-npm run reset-project
-```
+⦁	Manual coaching methods are subjective and time-consuming
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+⦁	Players lack instant, objective feedback on technique quality
 
-## Learn more
+⦁	Existing badminton apps mainly focus on scores, not body movement analysis
 
-To learn more about developing your project with Expo, look at the following resources:
+⦁	SmashPro bridges this gap by offering real-time, data-driven coaching assistance through a mobile platform.
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+🛠️ Technologies Used
 
-## Join the community
+Frontend
 
-Join our community of developers creating universal apps.
+⦁	React Native (Expo)
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+⦁	JavaScript
+
+⦁	Expo AV (video playback)
+
+Backend
+
+⦁	FastAPI (Python)
+
+⦁	MongoDB
+
+⦁	RESTful APIs
+
+AI & Analysis
+
+⦁	Computer Vision
+
+⦁	Pose Estimation
+
+⦁	Machine Learning–based motion evaluation
+
+📱 Application Workflow
+
+⦁	User signs in to the mobile app
+
+⦁	Records or uploads a badminton training video
+
+⦁	Video is processed on the backend for action and pose analysis
+
+⦁	AI generates technique feedback for each detected action
+
+⦁	User views session analysis and history through the app
+
+👩‍💻 Author
+
+Lakkhee Warangana
+Undergraduate Software Engineering Student
+Junior Software Developer
+
